@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Press+Start+2P&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Press+Start+2P&display=swap');
+
+body {
+    background-image: url("../imgs/terraria.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    display: flex;
+}
+
+form, .container {
+    background: rgba(25, 25, 40, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(52, 152, 219, 0.2);
+    border: 2px solid #2ecc71; 
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-out;
+}
+
+h1 {
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 1.1rem;
+    color: #2ecc71;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+h2 {
+    font-size: 1rem;
+    color: #bdc3c7;
+    font-family: "Poppins", sans-serif;
+    font-weight: normal;
+}
+
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 5px;
+    border: none;
+    background: #0f3460;
+    color: white;
+    font-size: 1rem;
+}
+
+input[type="submit"] {
+    background: #2ecc71;
+    color: #1a1a2e;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 0 #27ae60;
+    margin-top: 20px;
+    font-family: 'Press Start 2P', cursive; 
+}
+
+input[type="submit"]:hover {
+    background: #27ae60;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #1e8449;
+}
+
+input[type="submit"]:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #1e8449;
+}
+
+.value {
+    color: #f1c40f; 
+    font-weight: bold;
+}
+
+p {
+    margin: 15px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 5px;
+}
+
+img {
+     height: 10vh;
+}
